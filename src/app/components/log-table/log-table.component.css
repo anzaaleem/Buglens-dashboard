@@ -1,0 +1,45 @@
+.full-width { width: 100%; }
+
+.sticky-header { position: sticky; top: 0; background: #fff; z-index: 2; }
+.zebra:nth-child(even) { background: #fafafa; }
+
+.ellipsis {
+  max-width: 240px;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.monospace {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.stack-preview {
+  max-width: 360px;
+  max-height: 96px;
+  overflow: auto;
+  white-space: pre-wrap;
+  line-height: 1.2;
+  background: #f6f6f6;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.icon-btn, .link-btn {
+  margin-left: 6px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.logs-card .card-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-bottom: 8px;
+}
+.logs-card .badge {
+  background: #e8eefc; color: #2a59d1; border-radius: 999px;
+  padding: 0 8px; margin-left: 8px; font-size: 12px;
+}
+

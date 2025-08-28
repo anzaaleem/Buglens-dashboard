@@ -1,0 +1,12 @@
+<mat-toolbar color="primary" class="topbar">
+    <span class="brand">BugLens</span>
+    <span class="spacer"></span>
+
+    <div class="quick-search">
+        <input placeholder="Search message or URL…" (keyup.enter)="onSearch($event)">
+    </div>
+
+    <button mat-icon-button aria-label="refresh" (click)="refresh.emit()">
+        <mat-icon>refresh</mat-icon>
+    </button>
+</mat-toolbar>

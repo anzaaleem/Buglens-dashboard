@@ -1,0 +1,8 @@
+.shell { height: 100vh; background: #f6f7fb; }
+.side  { width: 240px; border-right: 1px solid #e5e7eb; }
+.content { padding: 20px; max-width: 1320px; margin: 0 auto; }
+
+@media (max-width: 900px) {
+  .side { width: 200px; }
+  .content { padding: 12px; }
+}

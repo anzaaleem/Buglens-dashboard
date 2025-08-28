@@ -1,0 +1,13 @@
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
+
+/* Base */
+html, body { height: 100%; }
+body { margin: 0; background: #f6f7fb; font-family: Roboto, Arial, sans-serif; }
+
+/* Ensure toolbar content never clips */
+.mat-toolbar { overflow: visible; }
+
+/* Safety for icons/text overflow in toolbar brand */
+.brand { white-space: nowrap; }
+
+/* Sidenav/content layout polish (already similar, keep or merge) */
